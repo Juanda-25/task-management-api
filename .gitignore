@@ -1,0 +1,50 @@
+code .
+```
+
+O abre VS Code y abre la carpeta del proyecto.
+
+---
+
+### Busca el archivo `.gitignore` en VS Code
+
+Está en la raíz del proyecto (puede aparecer como un archivo vacío).
+
+### Abre `.gitignore` y pega este contenido completo:
+```
+# Python
+*.py[cod]
+*$py.class
+*.so
+.Python
+__pycache__/
+*.pyc
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# Entorno virtual
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Variables de entorno
+.env
+.env.local
+
+# Migraciones (opcional)
+# */migrations/*.py
+# !*/migrations/__init__.py
